@@ -1,0 +1,16 @@
+{
+  "name": "sam-ellie-film-finder",
+  "version": "1.0.0",
+  "description": "A tournament-style movie recommendation app for Sam & Ellie",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["movie", "recommendation", "tournament", "express"],
+  "author": "Sam",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

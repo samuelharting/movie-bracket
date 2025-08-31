@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sam & Ellie's Film Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Start Screen -->
+    <div id="start-screen" class="screen active">
+        <div class="container">
+            <h1 class="app-title">🎬 Sam & Ellie's<br>Film Finder</h1>
+            <p class="subtitle">Tournament-style movie picker</p>
+            <button id="start-btn" class="big-button">Start Picking Movies!</button>
+        </div>
+    </div>
+
+    <!-- Game Screen -->
+    <div id="game-screen" class="screen">
+        <div class="container">
+            <div class="header">
+                <h2 class="round-info"><span id="current-round">Play-In</span></h2>
+                <p class="match-info">Match <span id="current-match">1</span> of <span id="total-matches">4</span></p>
+                
+                <!-- Progress Bar -->
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill" style="width: 0%"></div>
+                    </div>
+                    <div class="progress-text" id="progress-text">Tournament Progress</div>
+                </div>
+            </div>
+
+            <div class="movie-selection">
+                <!-- Top Movie -->
+                <div class="movie-card" id="movie-top">
+                    <div class="movie-poster">
+                        <img id="poster-top" src="" alt="Movie Poster" class="poster-img">
+                    </div>
+                    <div class="movie-info">
+                        <h3 class="movie-title" id="title-top"></h3>
+                        <p class="movie-year" id="year-top"></p>
+                        <div class="genre-badge" id="genre-top"></div>
+                    </div>
+                </div>
+
+                <!-- Pick One Button -->
+                <div class="pick-section">
+                    <button id="pick-btn" class="pick-button">
+                        <span class="arrow up">↑</span>
+                        <span class="pick-text">Pick One</span>
+                        <span class="arrow down">↓</span>
+                    </button>
+                </div>
+
+                <!-- Bottom Movie -->
+                <div class="movie-card" id="movie-bottom">
+                    <div class="movie-poster">
+                        <img id="poster-bottom" src="" alt="Movie Poster" class="poster-img">
+                    </div>
+                    <div class="movie-info">
+                        <h3 class="movie-title" id="title-bottom"></h3>
+                        <p class="movie-year" id="year-bottom"></p>
+                        <div class="genre-badge" id="genre-bottom"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Final Screen -->
+    <div id="final-screen" class="screen">
+        <div class="container">
+            <div class="celebration">
+                <h1 class="winner-title">🏆 Winner! 🏆</h1>
+                <div class="winner-movie">
+                    <div class="movie-poster winner-poster">
+                        <img id="winner-poster" src="" alt="Winning Movie" class="poster-img">
+                    </div>
+                    <div class="movie-info">
+                        <h2 class="movie-title winner-movie-title" id="winner-title"></h2>
+                        <p class="movie-year winner-movie-year" id="winner-year"></p>
+                        <div class="genre-badge" id="winner-genre"></div>
+                    </div>
+                </div>
+                <p class="celebration-text">🎉 Perfect choice for your movie night! 🎉</p>
+                <button id="restart-btn" class="big-button">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
