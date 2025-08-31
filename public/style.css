@@ -15,12 +15,13 @@ body {
 
 .container {
     max-width: 100%;
-    padding: 20px;
-    min-height: 100vh;
+    padding: 10px;
+    height: 100vh;
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
+    overflow: hidden;
 }
 
 /* Screen management */
@@ -76,7 +77,8 @@ body {
 /* Game Screen */
 .header {
     text-align: center;
-    margin-bottom: 2rem;
+    margin-bottom: 1rem;
+    flex-shrink: 0;
 }
 
 .round-info {
@@ -124,18 +126,27 @@ body {
 .movie-selection {
     width: 100%;
     max-width: 400px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    min-height: 0;
 }
 
 /* Movie Cards */
 .movie-card {
     background: rgba(255, 255, 255, 0.1);
     border-radius: 20px;
-    padding: 20px;
-    margin: 15px 0;
+    padding: 15px;
+    margin: 5px 0;
     backdrop-filter: blur(10px);
     border: 1px solid rgba(255, 255, 255, 0.2);
     transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
     cursor: pointer;
+    flex: 1;
+    max-height: 40vh;
+    display: flex;
+    flex-direction: column;
 }
 
 .movie-card:hover {
@@ -151,15 +162,16 @@ body {
 
 .movie-poster {
     width: 100%;
-    height: 240px;
+    height: 60%;
     background: linear-gradient(45deg, #333, #555);
     border-radius: 15px;
-    margin-bottom: 15px;
+    margin-bottom: 10px;
     display: flex;
     align-items: center;
     justify-content: center;
     overflow: hidden;
     position: relative;
+    flex-shrink: 0;
 }
 
 .poster-img {
@@ -173,18 +185,23 @@ body {
 
 .movie-info {
     text-align: center;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
 }
 
 .movie-title {
-    font-size: 1.3rem;
-    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+    margin-bottom: 0;
     font-weight: bold;
 }
 
 .movie-year {
-    font-size: 1rem;
+    font-size: 0.9rem;
     opacity: 0.8;
-    margin-bottom: 0.5rem;
+    margin-bottom: 0;
 }
 
 /* Genre Badges */
@@ -221,8 +238,9 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    margin: 20px 0;
+    margin: 10px 0;
     position: relative;
+    flex-shrink: 0;
 }
 
 .pick-button {
@@ -317,23 +335,40 @@ body {
 /* Responsive design */
 @media (max-width: 480px) {
     .container {
-        padding: 15px;
+        padding: 10px;
+        height: 100vh;
     }
     
     .app-title {
-        font-size: 2rem;
+        font-size: 1.8rem;
     }
     
     .movie-card {
-        padding: 15px;
+        padding: 10px;
+        margin: 3px 0;
+        max-height: 38vh;
     }
     
     .movie-poster {
-        height: 200px;
+        height: 55%;
+        margin-bottom: 8px;
+    }
+    
+    .movie-title {
+        font-size: 1rem;
+    }
+    
+    .movie-year {
+        font-size: 0.8rem;
+    }
+    
+    .genre-badge {
+        font-size: 0.7rem;
+        padding: 2px 8px;
     }
     
     .winner-poster {
-        height: 220px;
+        height: 200px;
     }
     
     .pick-button {
@@ -343,6 +378,20 @@ body {
     
     .arrow {
         font-size: 1rem;
+    }
+    
+    .round-info {
+        font-size: 1.3rem;
+        margin-bottom: 0.3rem;
+    }
+    
+    .match-info {
+        font-size: 0.9rem;
+        margin-bottom: 0.8rem;
+    }
+    
+    .progress-text {
+        font-size: 0.8rem;
     }
 }
 
